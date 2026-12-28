@@ -46,8 +46,6 @@
 
 ## 🚀 Come si comincia
 
-Non c'è niente da installare: Arcadia è un solo file.
-
 1. **[Scarica `Arcadia.exe`](https://github.com/theponzETH/ARCADIA/releases/latest/download/Arcadia.exe)** e mettilo in una cartella tutta sua
 2. Accanto crea queste cartelle e riempile con i tuoi file:
 
