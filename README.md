@@ -5,7 +5,7 @@
 <h3 align="center">I tuoi giochi e i tuoi emulatori in un'unica libreria. 116 sistemi, un solo programma.</h3>
 
 <p align="center">
-  <a href="https://github.com/theponzETH/ARCADIA/releases/latest/download/Arcadia.exe"><img src="immagini/scarica.png" alt="Scarica Arcadia" height="46"></a>
+  <a href="https://github.com/theponzETH/ARCADIA/releases/download/v2.02/Arcadia_per_iniziare.zip"><img src="immagini/scarica.png" alt="Scarica Arcadia" height="46"></a>
   &nbsp;
   <a href="https://t.me/r36sita"><img src="immagini/telegram.png" alt="Canale Telegram" height="46"></a>
   &nbsp;
@@ -46,22 +46,25 @@
 
 ## 🚀 Come si comincia
 
-1. **[Scarica `Arcadia.exe`](https://github.com/theponzETH/ARCADIA/releases/latest/download/Arcadia.exe)** e mettilo in una cartella tutta sua
-2. Accanto crea queste cartelle e riempile con i tuoi file:
+1. **[Scarica Arcadia](https://github.com/theponzETH/ARCADIA/releases/download/v2.02/Arcadia_per_iniziare.zip)** ed estrai lo zip dove vuoi. Le cartelle sono già pronte:
 
-```text
-Arcadia.exe
-#EMULATORI\      un emulatore per cartella
-    PCSX2\
-    Dolphin\
-#GIOCHI\         una cartella per console
-    ps2\
-    snes\
-    arcade\
-#BIOS\           i BIOS, tutti insieme
-```
+   ```text
+   Arcadia.exe
+   Guida Arcadia.pdf      il primo gioco in 5 passi
+   #EMULATORI\            una cartella per ogni emulatore
+       PCSX2\
+       Dolphin\
+   #GIOCHI\               una cartella per ogni console
+       PlayStation 2\
+       Super Nintendo\
+       Arcade\
+   #BIOS\                 i BIOS, tutti insieme
+   ```
 
+2. Metti emulatori e giochi nelle loro cartelle: in ognuna un foglietto ti dice cosa ci va
 3. Apri Arcadia, scegli un gioco e premi **Invio**
+
+È la prima volta? Apri **Guida Arcadia.pdf**, che trovi nello zip: spiega tutto un passo alla volta.
 
 Se qualcosa non parte, vai in **Emulatori → Cosa manca**.
 
@@ -110,7 +113,7 @@ No. Arcadia organizza e avvia quello che hai già.
 Perché il programma non ha la firma digitale. Scaricala solo da questa pagina o dal [canale Telegram](https://t.me/r36sita).
 
 **Come la aggiorno?**<br>
-Dalla v2.01 non devi fare niente: la versione nuova arriva da sola e si installa quando chiudi Arcadia. Se hai una versione più vecchia, sostituisci `Arcadia.exe` una volta sola e lascia le altre cartelle dove sono.
+Dalla v2.01 non devi fare niente: la versione nuova arriva da sola e si installa quando chiudi Arcadia. Se hai una versione più vecchia, scarica [`Arcadia.exe`](https://github.com/theponzETH/ARCADIA/releases/latest/download/Arcadia.exe) e sostituisci il tuo, una volta sola. Le altre cartelle lasciale dove sono.
 
 **Dove finiscono copertine, preferiti e tempo di gioco?**<br>
 Accanto ad `Arcadia.exe`, nelle cartelle `#COVERS` e `#CONFIG`.
