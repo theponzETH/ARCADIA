@@ -70,9 +70,7 @@ Se qualcosa non parte, vai in **Emulatori → Cosa manca**.
 
 ## 🕹️ Sistemi supportati
 
-<details>
-<summary><b>Apri l'elenco completo: 116 sistemi</b></summary>
-<br>
+**Elenco completo: 116 sistemi**
 
 | Marca | Sistemi |
 |---|---|
@@ -89,8 +87,6 @@ Se qualcosa non parte, vai in **Emulatori → Cosa manca**.
 | **Altre console** | 3DO · Philips CD-i · ColecoVision · Intellivision · Odyssey² · Vectrex · Channel F · Bally Astrocade · Arcadia 2001 · Casio PV-1000 · CreatiVision · Super Cassette Vision · Casio Loopy · VTech V.Smile |
 | **Altri portatili** | Nokia N-Gage · Game.com · Mega Duck · Gamate · Watara Supervision |
 | **Motori e fantasy console** | ScummVM · Doom e mod · OpenBOR · Giochi Flash · TIC-80 · Uzebox |
-
-</details>
 
 ## ⌨️ Scorciatoie
 
