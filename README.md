@@ -22,6 +22,16 @@
   <img src="immagini/libreria.png" alt="La libreria di Arcadia" width="100%">
 </p>
 
+## 🎬 Guardala in azione
+
+**Il trailer**
+
+https://github.com/user-attachments/assets/0e37c282-a9e5-4560-aae6-0a670c17a3df
+
+**Come funziona, in due minuti**
+
+https://github.com/user-attachments/assets/a5da9a6f-dc1b-444a-9b21-1b5cdd966162
+
 ## ✨ Cosa fa
 
 - 🎮 **Una libreria sola.** Trova i giochi nelle tue cartelle, li divide per console e li avvia con l'emulatore giusto
